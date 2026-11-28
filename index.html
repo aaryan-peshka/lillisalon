@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lilli Beauty Salon — Hair, Skin, Nails &amp; Bridal in Mahipalpur, New Delhi</title>
+<meta name="description" content="Lilli Beauty Salon by Maya Sharma. Hair, colour, skin, nails and bridal artistry on Vasant Kunj Road, Mahipalpur, New Delhi. Rated 4.9 by 1,188 guests on Google. Open daily, 9 AM – 9 PM.">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="scrollbar" aria-hidden="true"><span id="scrollProgress"></span></div>
+<div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Lilli Salon — home">
+    <img class="brand__mark" src="assets/img/logo-mark.png" alt="" width="64" height="64">
+    <span class="brand__word">Lilli <em>Salon</em></span>
+  </a>
+
+  <nav class="nav__links" aria-label="Sections">
+    <a href="#salon"><span>01</span>Salon</a>
+    <a href="#services"><span>02</span>Services</a>
+    <a href="#looks"><span>03</span>The look</a>
+    <a href="#reviews"><span>04</span>Reviews</a>
+    <a href="#visit"><span>05</span>Visit</a>
+  </nav>
+
+  <div class="nav__end">
+    <a class="btn btn--sm" href="tel:+919313664804" data-cursor="Call">
+      Book<span class="btn__dot"></span>
+    </a>
+    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu__inner">
+    <nav class="menu__nav" aria-label="Menu">
+      <a href="#salon"><span>01</span>The salon</a>
+      <a href="#services"><span>02</span>Services</a>
+      <a href="#looks"><span>03</span>The look</a>
+      <a href="#reviews"><span>04</span>Reviews</a>
+      <a href="#visit"><span>05</span>Visit</a>
+    </nav>
+    <div class="menu__foot">
+      <div>
+        <p class="menu__k">Call / WhatsApp</p>
+        <a class="menu__v" href="tel:+919313664804">+91 93136 64804</a>
+      </div>
+      <div>
+        <p class="menu__k">Find us</p>
+        <p class="menu__v menu__v--sm">3, Vasant Kunj Rd, K-Block,<br>Mahipalpur Village, New Delhi 110037</p>
+      </div>
+      <div>
+        <p class="menu__k">Follow</p>
+        <a class="menu__v" href="https://www.instagram.com/lillibeautysalon/" target="_blank" rel="noopener">Instagram ↗</a>
+        <a class="menu__v" href="https://www.youtube.com/@lillibeautysalon" target="_blank" rel="noopener">YouTube ↗</a>
+      </div>
+    </div>
+  </div>
+  <img class="menu__mark" src="assets/img/logo-full.png" alt="Lilli Salon by Maya Sharma" width="220" height="220">
+</div>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top" data-hero>
+    <div class="hero__copy">
+      <p class="eyebrow">Mahipalpur · New Delhi</p>
+      <h1 class="hero__title">
+        <span class="line"><span class="line__i" style="--d:.05s">Beauty that</span></span>
+        <span class="line"><span class="line__i" style="--d:.16s">feels <em>like you.</em></span></span>
+      </h1>
+      <p class="hero__lede">Hair, colour, skin, nails and bridal artistry on Vasant Kunj Road — honest advice, a steady hand, and a room that asks you to slow down.</p>
+
+      <div class="hero__actions">
+        <a class="btn" href="tel:+919313664804" data-cursor="Call">Reserve your chair</a>
+        <a class="btn btn--ghost" href="#services" data-cursor="Scroll">Services <span class="arrow">↘</span></a>
+      </div>
+
+      <div class="hero__meta">
+        <div class="rating">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <p><strong>4.9</strong> <span>from 1,188 Google reviews</span></p>
+        </div>
+        <div class="hero__hours">
+          <span class="dot" id="openDot" aria-hidden="true"></span>
+          <p><strong id="openState">Open daily</strong> <span>9 AM – 9 PM</span></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__stage">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <figure class="hero__frame">
+        <img src="assets/img/hero.jpg" alt="A guest with glossy, softly waved hair and warm caramel highlights at Lilli Beauty Salon" width="880" height="1184" fetchpriority="high">
+      </figure>
+
+      <div class="hero__seal" aria-hidden="true">
+        <svg viewBox="0 0 120 120">
+          <defs><path id="sealPath" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"></path></defs>
+          <text><textPath href="#sealPath">LILLI BEAUTY SALON · MAHIPAUR · NEW DELHI · </textPath></text>
+          <circle cx="60" cy="60" r="2" fill="currentColor"></circle>
+        </svg>
+      </div>
+
+      <div class="hero__card">
+        <img src="assets/img/logo-mark.png" alt="" width="44" height="44">
+        <p><span>Founder &amp; lead artist</span><strong>Maya Sharma</strong></p>
+      </div>
+
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <span>Scroll</span>
+      <i></i>
+    </div>
+
+    <span class="hero__ghost" aria-hidden="true">Lilli</span>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__shift">
+      <div class="ticker__row">
+        <span>Hair</span><i></i><span>Colour</span><i></i><span>Skin</span><i></i><span>Nails</span><i></i><span>Bridal</span><i></i><span>Makeup</span><i></i>
+        <span>Hair</span><i></i><span>Colour</span><i></i><span>Skin</span><i></i><span>Nails</span><i></i><span>Bridal</span><i></i><span>Makeup</span><i></i>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTRO -->
+  <section class="intro" id="salon" aria-labelledby="introTitle">
+    <div class="intro__grid wrap">
+      <div class="intro__aside">
+        <p class="label"><span>01</span> The salon</p>
+        <p class="intro__note">A small studio with a serious standard — quietly tucked into K-Block, Mahipalpur.</p>
+        <a class="link-underline" href="#visit">Find the door <span>↗</span></a>
+      </div>
+
+      <div class="intro__body">
+        <h2 class="intro__lead" id="introTitle" data-words>Lilli is a neighbourhood salon that behaves like a private studio: unhurried, spotless, and honest about what your hair can actually do.</h2>
+        <p class="intro__sub" data-reveal>Maya Sharma and her team work with a simple belief — beauty should never feel like a gamble. You are told what will suit you, what it costs, and how to keep it looking right long after you leave the chair.</p>
+      </div>
+    </div>
+
+    <div class="stats wrap" data-reveal>
+      <div class="stat">
+        <p class="stat__v"><span data-count="4.9" data-decimals="1">4.9</span><em>★</em></p>
+        <p class="stat__k">Google rating</p>
+      </div>
+      <div class="stat">
+        <p class="stat__v"><span data-count="1188">1,188</span></p>
+        <p class="stat__k">Guest reviews</p>
+      </div>
+      <div class="stat">
+        <p class="stat__v">9<span class="dash">–</span>9</p>
+        <p class="stat__k">Open every day</p>
+      </div>
+      <div class="stat">
+        <p class="stat__v">4.4<em>k</em></p>
+        <p class="stat__k">Instagram followers</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE STANDARD (pinned horizontal) -->
+  <section class="standard is-dark" data-pin="hscroll" aria-labelledby="standardTitle">
+    <div class="pin-inner">
+      <div class="standard__head wrap">
+        <div>
+          <p class="label"><span>02</span> The Lilli standard</p>
+          <h2 id="standardTitle">Four things we <em>never</em> compromise.</h2>
+        </div>
+        <p class="standard__hint"><span aria-hidden="true">Drag the scroll —</span> the room moves sideways.</p>
+      </div>
+
+      <div class="hscroll">
+        <div class="hscroll__track standard__track">
+          <article class="std-card">
+            <span class="std-card__n">01</span>
+            <div>
+              <h3>Honest<br><em>consultation</em></h3>
+              <p>We tell you what will suit your hair, face and routine — even when the honest answer is “not today”.</p>
+            </div>
+            <span class="std-card__tag">Before anything is touched</span>
+          </article>
+
+          <article class="std-card">
+            <span class="std-card__n">02</span>
+            <div>
+              <h3>Trained<br><em>hands</em></h3>
+              <p>Cuts, colour and skin work handled by a team that trains, practises and takes the time to get the detail right.</p>
+            </div>
+            <span class="std-card__tag">Technique over trend</span>
+          </article>
+
+          <article class="std-card">
+            <span class="std-card__n">03</span>
+            <div>
+              <h3>Hygiene,<br><em>quietly obsessed</em></h3>
+              <p>Fresh linen, sanitised tools and professional products — the invisible part of the service that guests notice anyway.</p>
+            </div>
+            <span class="std-card__tag">Spotless, always</span>
+          </article>
+
+          <article class="std-card">
+            <span class="std-card__n">04</span>
+            <div>
+              <h3>Clear,<br><em>fair pricing</em></h3>
+              <p>You hear the price before we begin. No surprises, no upsell at the counter — just the treatment you came for.</p>
+            </div>
+            <span class="std-card__tag">Quoted upfront</span>
+          </article>
+
+          <article class="std-card std-card--accent">
+            <div>
+              <p class="std-card__script">Ready when you are</p>
+              <h3>One call,<br><em>one chair.</em></h3>
+            </div>
+            <a class="std-card__cta" href="tel:+919313664804">+91 93136 64804 <span>↗</span></a>
+          </article>
+        </div>
+      </div>
+
+      <div class="pin-meter" aria-hidden="true"><span></span></div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services" aria-labelledby="servicesTitle">
+    <div class="services__head wrap">
+      <div>
+        <p class="label"><span>03</span> The menu</p>
+        <h2 id="servicesTitle">Everything, in <em>one address.</em></h2>
+      </div>
+      <p class="services__note">Six houses of care. Every service begins with a conversation, not a price list.</p>
+    </div>
+
+    <div class="stack">
+      <article class="svc" style="--i:0">
+        <div class="svc__media">
+          <img src="assets/img/hero.jpg" alt="Soft, glossy waves after a cut and blow-dry finish" width="880" height="1184" loading="lazy">
+        </div>
+        <div class="svc__body">
+          <span class="svc__index" aria-hidden="true">01</span>
+          <p class="svc__kicker">Hair</p>
+          <h3>Hair <em>artistry</em></h3>
+          <p class="svc__desc">A cut that grows out well, a blow-dry that survives the drive home, and styling that suits your face rather than the internet.</p>
+          <ul class="svc__tags">
+            <li>Haircut</li><li>Blow-dry</li><li>Styling</li><li>Hair spa</li>
+          </ul>
+          <a class="svc__link" href="tel:+919313664804">Book this <span>→</span></a>
+        </div>
+      </article>
+
+      <article class="svc" style="--i:1">
+        <div class="svc__media">
+          <img src="assets/img/colour.jpg" alt="Caramel and honey balayage flowing through long dark hair" width="880" height="1184" loading="lazy">
+        </div>
+        <div class="svc__body">
+          <span class="svc__index" aria-hidden="true">02</span>
+          <p class="svc__kicker">Colour</p>
+          <h3>Colour &amp; <em>highlights</em></h3>
+          <p class="svc__desc">Global colour, highlights and balayage chosen in daylight, for your skin tone — with the shade explained before a single foil goes in.</p>
+          <ul class="svc__tags">
+            <li>Global colour</li><li>Highlights</li><li>Balayage</li><li>Root touch-up</li>
+          </ul>
+          <a class="svc__link" href="tel:+919313664804">Book this <span>→</span></a>
+        </div>
+      </article>
+
+      <article class="svc" style="--i:2">
+        <div class="svc__media">
+          <img src="assets/img/keratin.jpg" alt="Sleek, mirror-glossy hair after a smoothening treatment" width="880" height="1184" loading="lazy">
+        </div>
+        <div class="svc__body">
+          <span class="svc__index" aria-hidden="true">03</span>
+          <p class="svc__kicker">Texture</p>
+          <h3>Keratin, Botox <em>&amp; smoothening</em></h3>
+          <p class="svc__desc">For frizz that refuses to behave. We assess your hair’s condition first, then choose the lightest treatment that will actually hold.</p>
+          <ul class="svc__tags">
+            <li>Keratin</li><li>Hair Botox</li><li>Nanoplastia</li><li>Smoothening</li>
+          </ul>
+          <a class="svc__link" href="tel:+919313664804">Book this <span>→</span></a>
+        </div>
+      </article>
+
+      <article class="svc" style="--i:3">
+        <div class="svc__media">
+          <img src="assets/img/facial.jpg" alt="A relaxing signature facial being applied with a soft brush" width="1248" height="832" loading="lazy">
+        </div>
+        <div class="svc__body">
+          <span class="svc__index" aria-hidden="true">04</span>
+          <p class="svc__kicker">Skin</p>
+          <h3>Skin &amp; <em>facials</em></h3>
+          <p class="svc__desc">Clean-ups, de-tan and glow facials with a proper extraction and a massage that makes the appointment worth the trip on its own.</p>
+          <ul class="svc__tags">
+            <li>Signature facial</li><li>Clean-up</li><li>De-tan</li><li>Threading</li>
+          </ul>
+          <a class="svc__link" href="tel:+919313664804">Book this <span>→</span></a>
+        </div>
+      </article>
+
+      <article class="svc" style="--i:4">
+        <div class="svc__media">
+          <img src="assets/img/nails.jpg" alt="Manicured hands with glossy terracotta nail polish" width="1184" height="880" loading="lazy">
+        </div>
+        <div class="svc__body">
+          <span class="svc__index" aria-hidden="true">05</span>
+          <p class="svc__kicker">Hands &amp; feet</p>
+          <h3>Manicure <em>&amp; pedicure</em></h3>
+          <p class="svc__desc">Soaks, scrubs and shaping done slowly — with wax warm enough to be painless and a finish neat enough to photograph.</p>
+          <ul class="svc__tags">
+            <li>Manicure</li><li>Pedicure</li><li>Nail paint</li><li>Hand &amp; foot care</li>
+          </ul>
+          <a class="svc__link" href="tel:+919313664804">Book this <span>→</span></a>
+        </div>
+      </article>
+
+      <article class="svc" style="--i:5">
+        <div class="svc__media">
+          <img src="assets/img/bridal.jpg" alt="Bridal makeup in warm bronze tones with gold jewellery and a red dupatta" width="880" height="1184" loading="lazy">
+        </div>
+        <div class="svc__body">
+          <span class="svc__index" aria-hidden="true">06</span>
+          <p class="svc__kicker">Occasion</p>
+          <h3>Bridal &amp; <em>party makeup</em></h3>
+          <p class="svc__desc">Skin-first prep, a trial if you want one, and makeup that reads beautifully in photographs and in person — never a mask.</p>
+          <ul class="svc__tags">
+            <li>Bridal makeup</li><li>Party makeup</li><li>Pre-bridal</li><li>Hair styling</li>
+          </ul>
+          <a class="svc__link" href="https://wa.me/919313664804" target="_blank" rel="noopener">Enquire on WhatsApp <span>→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- LOOKS (pinned horizontal gallery) -->
+  <section class="looks is-dark" id="looks" data-pin="hscroll" aria-labelledby="looksTitle">
+    <div class="pin-inner">
+      <div class="looks__head wrap">
+        <div>
+          <p class="label"><span>04</span> The Lilli look</p>
+          <h2 id="looksTitle">Finishing <em>touches.</em></h2>
+        </div>
+        <div class="pin-counter" aria-hidden="true">
+          <span data-pin-index>01</span><i></i><span>06</span>
+        </div>
+      </div>
+
+      <div class="hscroll">
+        <div class="hscroll__track looks__track">
+          <div class="look look--intro">
+            <p class="look__script">Beauty, hair, nails &amp; makeup</p>
+            <h3>Made to be<br><em>lived in.</em></h3>
+            <p class="look__copy">A few recent finishes from the chair — colour, gloss, glow and the occasional red dupatta.</p>
+          </div>
+
+          <figure class="look">
+            <div class="look__img"><img src="assets/img/colour.jpg" alt="Caramel balayage on long dark hair" width="880" height="1184" loading="lazy"></div>
+            <figcaption><span>Caramel balayage</span><span>Colour</span></figcaption>
+          </figure>
+
+          <figure class="look">
+            <div class="look__img"><img src="assets/img/bridal.jpg" alt="Warm bronze bridal makeup with gold jewellery" width="880" height="1184" loading="lazy"></div>
+            <figcaption><span>Bridal, in bronze</span><span>Makeup</span></figcaption>
+          </figure>
+
+          <figure class="look">
+            <div class="look__img"><img src="assets/img/keratin.jpg" alt="Glossy, smooth hair after a keratin treatment" width="880" height="1184" loading="lazy"></div>
+            <figcaption><span>Glass-gloss finish</span><span>Texture</span></figcaption>
+          </figure>
+
+          <figure class="look">
+            <div class="look__img"><img src="assets/img/facial.jpg" alt="A calm facial treatment in progress" width="1248" height="832" loading="lazy"></div>
+            <figcaption><span>The glow facial</span><span>Skin</span></figcaption>
+          </figure>
+
+          <figure class="look">
+            <div class="look__img"><img src="assets/img/nails.jpg" alt="Terracotta manicure on elegant hands" width="1184" height="880" loading="lazy"></div>
+            <figcaption><span>Terracotta manicure</span><span>Nails</span></figcaption>
+          </figure>
+
+          <figure class="look">
+            <div class="look__img"><img src="assets/img/interior.jpg" alt="The warm, cream and brass interior of Lilli Beauty Salon" width="1248" height="832" loading="lazy"></div>
+            <figcaption><span>The room, at golden hour</span><span>Studio</span></figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="pin-meter" aria-hidden="true"><span></span></div>
+    </div>
+  </section>
+
+  <!-- MAYA -->
+  <section class="maya" id="maya" aria-labelledby="mayaTitle">
+    <div class="maya__grid wrap">
+      <div class="maya__media">
+        <svg class="flourish" viewBox="0 0 600 220" aria-hidden="true" data-draw>
+          <path d="M14,196 C118,58 262,18 330,104 C384,172 486,184 588,66" fill="none" stroke="currentColor" stroke-width="1.1"></path>
+        </svg>
+        <figure class="maya__frame">
+          <img src="assets/img/interior.jpg" alt="The interior of Lilli Beauty Salon in Mahipalpur, New Delhi" width="1248" height="832" loading="lazy" data-parallax="0.1">
+        </figure>
+        <div class="maya__plaque">
+          <img src="assets/img/logo-mark.png" alt="Lilli Salon monogram" width="120" height="120">
+        </div>
+        <p class="maya__caption">3, Vasant Kunj Rd · Mahipalpur</p>
+      </div>
+
+      <div class="maya__body">
+        <p class="label"><span>05</span> The hands</p>
+        <blockquote data-reveal>
+          <span class="quote-mark" aria-hidden="true">“</span>
+          Maya ji also helped me select the colour.
+        </blockquote>
+        <p class="maya__attr">— Aradhana Pandey, Google review</p>
+
+        <div class="maya__text">
+          <p data-reveal>Maya Sharma built Lilli around a belief she repeats to almost every guest: honesty first, beauty second. It is why the salon is known less for chasing trends and more for listening.</p>
+          <p data-reveal>Which shade will flatter you in daylight. Which treatment your hair can carry without breaking. What to do at home so the finish lasts past the weekend. That is the whole method — and it is why guests come back with their sisters.</p>
+        </div>
+
+        <ul class="maya__facts">
+          <li><span>Founder</span>Maya Sharma</li>
+          <li><span>Studio</span>K-Block, Mahipalpur</li>
+          <li><span>Hours</span>Daily, 9 AM – 9 PM</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews is-dark" id="reviews" aria-labelledby="reviewsTitle">
+    <div class="wrap">
+      <div class="reviews__top">
+        <div>
+          <p class="label"><span>06</span> In their words</p>
+          <h2 id="reviewsTitle">1,188 guests.<br><em>4.9 stars.</em></h2>
+        </div>
+        <div class="reviews__score">
+          <p class="reviews__num">4.9</p>
+          <div>
+            <span class="stars stars--lg" aria-hidden="true">★★★★★</span>
+            <p class="reviews__count">Google reviews · Mahipalpur</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="reviews__grid">
+        <article class="rev" data-reveal>
+          <span class="rev__q" aria-hidden="true">”</span>
+          <p class="rev__text">I am very happy after getting my highlights done. The staff’s behaviour is very good, and Maya ji also helped me to select the colour. I am very satisfied with the service at Lilli Salon.</p>
+          <footer class="rev__foot">
+            <span class="rev__avatar" aria-hidden="true">A</span>
+            <div><strong>Aradhana Pandey</strong><span>Google review · ★★★★★</span></div>
+          </footer>
+        </article>
+
+        <article class="rev" data-reveal style="--d:.08s">
+          <span class="rev__q" aria-hidden="true">”</span>
+          <p class="rev__text">Excellent service for facial, waxing and manicure pedicure. Very hygienic. Staff is well-trained and polite. They use good quality products and maintain cleanliness. My facial glow amazing and waxing was painless with no rashes.</p>
+          <footer class="rev__foot">
+            <span class="rev__avatar" aria-hidden="true">N</span>
+            <div><strong>N. Kailey</strong><span>Google review · ★★★★★</span></div>
+          </footer>
+        </article>
+
+        <article class="rev" data-reveal style="--d:.16s">
+          <span class="rev__q" aria-hidden="true">”</span>
+          <p class="rev__text">Excellent services, very good staff, hygienic atmosphere. 100 out of 100.</p>
+          <footer class="rev__foot">
+            <span class="rev__avatar" aria-hidden="true">G</span>
+            <div><strong>Google guest</strong><span>Google review · ★★★★★</span></div>
+          </footer>
+        </article>
+
+        <article class="rev" data-reveal style="--d:.24s">
+          <span class="rev__q" aria-hidden="true">”</span>
+          <p class="rev__text">Very nice experience — the beauty salon staff is also good behaviour.</p>
+          <footer class="rev__foot">
+            <span class="rev__avatar" aria-hidden="true">G</span>
+            <div><strong>Google guest</strong><span>Google review · ★★★★★</span></div>
+          </footer>
+        </article>
+      </div>
+
+      <div class="reviews__foot">
+        <a class="btn btn--ghost" href="https://maps.app.goo.gl/YGgbydPYAGvrGv8V6" target="_blank" rel="noopener" data-cursor="Maps">Read all 1,188 reviews <span class="arrow">↗</span></a>
+        <p>Reviews quoted from Lilli Beauty Salon’s Google Business profile.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="visit" id="visit" aria-labelledby="visitTitle">
+    <div class="wrap">
+      <div class="visit__head">
+        <p class="label"><span>07</span> Visit</p>
+        <h2 id="visitTitle">Come sit <em>with us.</em></h2>
+      </div>
+
+      <div class="visit__grid">
+        <div class="visit__info">
+          <dl class="rows">
+            <div class="row">
+              <dt>Address</dt>
+              <dd>3, Vasant Kunj Rd, K-Block,<br>Mahipalpur Village, Mahipalpur,<br>New Delhi, Delhi 110037</dd>
+            </div>
+            <div class="row">
+              <dt>Call</dt>
+              <dd><a class="link-underline" href="tel:+919313664804">+91 93136 64804</a><br><span class="muted">Same number on WhatsApp</span></dd>
+            </div>
+            <div class="row">
+              <dt>Hours</dt>
+              <dd>
+                <span class="hours-pill" id="hoursPill"><span class="dot" aria-hidden="true"></span><span id="openState2">Open daily</span></span><br>
+                Monday – Sunday · 9:00 AM – 9:00 PM
+              </dd>
+            </div>
+            <div class="row">
+              <dt>Follow</dt>
+              <dd><a class="link-underline" href="https://www.instagram.com/lillibeautysalon/" target="_blank" rel="noopener">Instagram ↗</a> &nbsp;·&nbsp; <a class="link-underline" href="https://www.youtube.com/@lillibeautysalon" target="_blank" rel="noopener">YouTube ↗</a></dd>
+            </div>
+          </dl>
+
+          <div class="visit__actions">
+            <a class="btn" href="https://wa.me/919313664804" target="_blank" rel="noopener" data-cursor="Chat">WhatsApp us</a>
+            <a class="btn btn--ghost" href="https://maps.app.goo.gl/YGgbydPYAGvrGv8V6" target="_blank" rel="noopener" data-cursor="Directions">Get directions <span class="arrow">↗</span></a>
+          </div>
+
+          <p class="visit__tip">Walk-ins are welcome, but a quick call on weekends saves you the wait.</p>
+        </div>
+
+        <div class="visit__map" data-reveal="clip">
+          <iframe
+            title="Lilli Beauty Salon on Google Maps"
+            src="https://www.google.com/maps?q=Lilli%20Beauty%20Salon%2C%203%20Vasant%20Kunj%20Rd%2C%20Mahipalpur%2C%20New%20Delhi%20110037&amp;output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          <div class="visit__map-chip"><span class="dot" aria-hidden="true"></span>K-Block, Mahipalpur</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer is-dark">
+  <div class="footer__top wrap">
+    <div class="footer__brand">
+      <img src="assets/img/logo-full.png" alt="Lilli Salon by Maya Sharma" width="200" height="200" loading="lazy">
+      <p>Beauty · Hair · Nails · Makeup.<br>Mahipalpur, New Delhi.</p>
+    </div>
+    <div class="footer__col">
+      <p class="footer__k">Visit</p>
+      <p>3, Vasant Kunj Rd, K-Block,<br>Mahipalpur, New Delhi 110037</p>
+      <a class="link-underline" href="https://maps.app.goo.gl/YGgbydPYAGvrGv8V6" target="_blank" rel="noopener">Open in Maps ↗</a>
+    </div>
+    <div class="footer__col">
+      <p class="footer__k">Reach us</p>
+      <a class="link-underline" href="tel:+919313664804">+91 93136 64804</a>
+      <a class="link-underline" href="https://www.instagram.com/lillibeautysalon/" target="_blank" rel="noopener">Instagram ↗</a>
+      <a class="link-underline" href="https://www.youtube.com/@lillibeautysalon" target="_blank" rel="noopener">YouTube ↗</a>
+    </div>
+  </div>
+
+  <div class="footer__big wrap" aria-hidden="true">Lilli Salon</div>
+
+  <div class="footer__base wrap">
+    <p>© <span data-year>2026</span> Lilli Beauty Salon by Maya Sharma</p>
+    <p>Open daily · 9 AM – 9 PM</p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
